@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+yarn-lock.yaml
+
+# Production build
+dist/
+.vite/
+
+# Environment variables
+.env*.local
+.env*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Binary files
+.DS_Store

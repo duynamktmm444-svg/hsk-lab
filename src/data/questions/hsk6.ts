@@ -1,0 +1,265 @@
+import type { RawLevelContent } from './types';
+import { essay, fill, listen, order, readSet, s, translation } from './types';
+
+export const hsk6Content: RawLevelContent = {
+  vocab: [
+    s(
+      'Chọn từ thích hợp: 面对突如其来的困难，他始终保持着 ____ 的心态，从容应对。',
+      ['惊慌失措', '镇定自若', '不知所措', '大惊小怪'],
+      1,
+      '镇定自若 = bình tĩnh tự nhiên. 惊慌失措/不知所措 = hoảng loạn, không biết làm gì; 大惊小怪 = chuyện bé xé ra to.',
+    ),
+    s(
+      'Chọn từ thích hợp: 这部小说以细腻的笔触 ____ 了主人公复杂的内心世界。',
+      ['雕刻', '绘画', '刻画', '规划'],
+      2,
+      '刻画 = khắc họa (tính cách, hình tượng). 雕刻 = điêu khắc; 绘画 = hội họa; 规划 = quy hoạch.',
+    ),
+    s(
+      'Chọn từ thích hợp: 无论外界如何变化，他始终坚守着自己的 ____，从不随波逐流。',
+      ['念头', '纪念', '怀念', '信念'],
+      3,
+      '坚守信念 = giữ vững niềm tin. 念头 = ý nghĩ thoáng qua; 纪念 = kỷ niệm; 怀念 = hoài niệm.',
+    ),
+    s(
+      'Chọn từ thích hợp: 这项改革措施 ____ 了广大群众的切身利益，因此得到了普遍支持。',
+      ['涉及', '涉足', '干涉', '交涉'],
+      0,
+      '涉及 = liên quan đến, đụng chạm tới. 涉足 = bén chân vào; 干涉 = can thiệp; 交涉 = giao thiệp, thương lượng.',
+    ),
+    s(
+      'Chọn từ thích hợp: 他的发言虽然简短，却 ____，引起了与会者的深思。',
+      ['夸夸其谈', '莫名其妙', '发人深省', '一目了然'],
+      2,
+      '发人深省 = khiến người ta suy nghĩ sâu sắc. 夸夸其谈 = nói ba hoa; 莫名其妙 = khó hiểu; 一目了然 = thấy ngay rõ ràng.',
+    ),
+    s(
+      'Chọn từ thích hợp: 由于准备充分，他在比赛中 ____，最终获得了冠军。',
+      ['默默无闻', '半途而废', '名落孙山', '脱颖而出'],
+      3,
+      '脱颖而出 = nổi bật hẳn lên. 默默无闻 = không ai biết đến; 半途而废 = bỏ dở giữa chừng; 名落孙山 = trượt, không có tên trong bảng.',
+    ),
+    s(
+      'Chọn từ thích hợp: 面对网上 ____ 的信息，我们要保持理性，先核实再转发。',
+      ['鱼龙混杂', '井然有序', '一应俱全', '相辅相成'],
+      0,
+      '鱼龙混杂 = tốt xấu lẫn lộn. 井然有序 = trật tự ngăn nắp; 一应俱全 = đầy đủ mọi thứ; 相辅相成 = bổ trợ lẫn nhau.',
+    ),
+    s(
+      'Chọn từ thích hợp: 两国领导人就共同关心的问题 ____ 了意见，并达成了多项共识。',
+      ['更换', '交换', '交替', '移交'],
+      1,
+      '交换意见 = trao đổi ý kiến (cách nói trang trọng). 更换 = thay thế; 交替 = xen kẽ; 移交 = chuyển giao.',
+    ),
+  ],
+  grammar: [
+    s(
+      'Chọn từ đúng: ____ 困难有多大，我们都不能动摇决心。',
+      ['尽管', '即使', '无论', '因为'],
+      2,
+      '无论 + đại từ nghi vấn (多 + tính từ) + 都/也: 无论困难有多大，我们都不能…',
+    ),
+    s(
+      'Chọn từ đúng: 他 ____ 工作再忙，每天也要抽出半小时读书。',
+      ['虽然', '即使', '因为', '只要'],
+      1,
+      '即使…也… = cho dù… cũng…: 即使工作再忙，每天也要…',
+    ),
+    s(
+      'Câu nào sau đây đúng ngữ pháp?',
+      [
+        '通过这次活动，使我明白了团队合作的重要性。',
+        '通过这次活动，我明白了团队合作的重要性。',
+        '通过这次活动，使我明白团队合作的重要性。',
+        '通过这次活动，让我明白了团队合作的重要性。',
+      ],
+      1,
+      'Lỗi “通过…使/让…” làm câu thiếu chủ ngữ. Bỏ 通过 hoặc bỏ 使/让; câu đúng: 通过这次活动，我明白了…',
+    ),
+    s(
+      'Câu nào sau đây có lỗi ngữ pháp?',
+      [
+        '他之所以能成功，是因为他付出了常人难以想象的努力。',
+        '不管遇到多大的困难，他从来没有想过放弃。',
+        '能否坚持锻炼，是身体健康的重要保证。',
+        '随着生活水平的提高，人们越来越重视健康。',
+      ],
+      2,
+      'Lỗi hai mặt – một mặt: “能否坚持锻炼” (có/không) không tương ứng với “是…保证”. Sửa: 坚持锻炼是身体健康的重要保证。',
+    ),
+    fill(
+      'Điền một chữ Hán: ____ 句话说，没有规矩，不成方圆。',
+      ['换'],
+      '换句话说 = nói cách khác, cụm từ nối dùng để diễn đạt lại ý theo cách khác.',
+    ),
+    fill(
+      'Điền một chữ Hán: 他的建议听上去有些道理，但仔细一想，____ 免太理想化了。',
+      ['未'],
+      '未免 = hơi quá, khó tránh khỏi (thường dùng để phê bình nhẹ): 未免太理想化了.',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['只有', '真正', '把', '群众', '利益', '放在', '心上', '，', '才能', '赢得', '大家', '信任', '。'],
+      '只有真正把群众利益放在心上，才能赢得大家信任。Chỉ khi thực sự đặt lợi ích của quần chúng trong lòng, mới có thể giành được sự tin tưởng của mọi người.',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['面对', '激烈', '的', '竞争', '，', '我们', '只有', '不断', '学习', '，', '才', '能', '立于不败之地', '。'],
+      '面对激烈的竞争，我们只有不断学习，才能立于不败之地。Đối mặt với cạnh tranh khốc liệt, chúng ta chỉ có không ngừng học hỏi mới đứng vững không thua.',
+    ),
+  ],
+  listening: [
+    listen(
+      '女：现在很多人习惯在手机上获取信息，您觉得这会影响深度阅读吗？\n男：不可否认，碎片化的信息能让我们快速了解新闻，但如果长期停留在这个层面，人的思考能力就会逐渐变弱。真正的深度阅读需要我们静下心来，与作者进行思想上的对话。',
+      'Người đàn ông lo ngại điều gì nếu chỉ tiếp xúc với thông tin phân mảnh lâu dài?',
+      ['Không thể đọc tin tức', 'Năng lực tư duy dần trở nên yếu đi', 'Không biết dùng điện thoại', 'Không còn hứng thú với công việc'],
+      1,
+      '如果长期停留在这个层面，人的思考能力就会逐渐变弱 = nếu dừng lại ở mức này lâu dài, năng lực tư duy của con người sẽ dần yếu đi.',
+    ),
+    listen(
+      '男：这次非遗展览为什么把体验区放在最显眼的位置？\n女：我们希望观众不只是隔着玻璃看展品，而是能亲手试一试。只有当传统文化与人们的日常生活产生联系，它才能真正“活”起来。',
+      'Mục đích của khu trải nghiệm trong triển lãm là gì?',
+      ['Để bán thêm sản phẩm lưu niệm', 'Để trang trí cho gian trưng bày', 'Để khán giả tự tay trải nghiệm và làm di sản văn hóa “sống” lại', 'Để giảm chi phí tổ chức'],
+      2,
+      '让观众能亲手试一试…传统文化与人们的日常生活产生联系，它才能真正“活”起来.',
+    ),
+    listen(
+      '女：听说你放弃了那份薪水更高的工作，不觉得可惜吗？\n男：薪水当然重要，但那份工作几乎每天都要加班到深夜，长期下来身体肯定吃不消。我更看重工作与生活之间的平衡。',
+      'Vì sao người nam từ chối công việc lương cao hơn?',
+      ['Vì thường xuyên tăng ca đến khuya, ảnh hưởng sức khỏe và mất cân bằng cuộc sống', 'Vì công ty quá xa nhà', 'Vì đồng nghiệp khó hòa hợp', 'Vì công việc không đúng chuyên ngành'],
+      0,
+      '每天都要加班到深夜，长期下来身体肯定吃不消…更看重工作与生活之间的平衡.',
+    ),
+    listen(
+      '男：您怎么看有些家长给孩子报很多兴趣班的现象？\n女：家长的出发点可以理解，但如果不顾孩子的兴趣和承受能力，一味地施加压力，往往会适得其反，甚至让孩子产生厌学情绪。',
+      'Bà ấy có quan điểm gì về việc phụ huynh đăng ký quá nhiều lớp năng khiếu cho con?',
+      ['Rất đáng khích lệ', 'Nên báo càng nhiều càng tốt', 'Cần áp dụng cho mọi gia đình', 'Có thể phản tác dụng, khiến trẻ chán học nếu không quan tâm sở thích và khả năng của trẻ'],
+      3,
+      '如果不顾孩子的兴趣和承受能力，一味地施加压力，往往会适得其反，甚至让孩子产生厌学情绪.',
+    ),
+    listen(
+      '女：这次城市改造保留了那片老街区，您认为它的价值在哪里？\n男：老街区是城市的记忆。高楼大厦可以复制，但历史留下的痕迹一旦消失，就再也找不回来了。保留它，并不是拒绝发展，而是让城市在发展中不失掉自己的特色。',
+      'Theo người nam, giá trị của khu phố cũ nằm ở đâu?',
+      ['Có thể bán với giá cao', 'Là ký ức của thành phố, giúp thành phố giữ được bản sắc khi phát triển', 'Có thể thay thế hoàn toàn nhà cao tầng', 'Giúp giảm dân số khu vực'],
+      1,
+      '老街区是城市的记忆…让城市在发展中不失掉自己的特色.',
+    ),
+    listen(
+      '男：你这次参加志愿者支教，最大的收获是什么？\n女：与其说是我在帮助他们，不如说是他们教会了我很多。看到孩子们在那么艰苦的条件下仍然渴望学习，我才真正明白什么是珍惜和坚持。',
+      'Câu “与其说是我在帮助他们，不如说是他们教会了我很多” thể hiện điều gì?',
+      ['Cô ấy không giúp được gì cho bọn trẻ', 'Cô ấy thấy việc dạy học vô nghĩa', 'Cô ấy nhận được nhiều bài học hơn những gì đã cho đi', 'Cô ấy muốn bỏ hoạt động tình nguyện'],
+      2,
+      'Cấu trúc 与其说 A 不如说 B: so với nói là A, không bằng nói là B — nhấn mạnh cô ấy học được nhiều hơn.',
+    ),
+  ],
+  reading: [
+    readSet(
+      'Giá trị của sự chậm rãi',
+      '在这个追求效率的时代，“快”几乎成了一种不容置疑的美德。外卖要半小时送达，短视频要三秒抓住眼球，知识被压缩成几分钟的音频课程。人们习惯了用最短的时间获取最多的信息，却很少停下来追问：这种“快”，究竟让我们得到了什么，又失去了什么？\n不可否认，效率的提升极大地便利了生活。然而，当速度成为唯一的标准时，许多需要时间沉淀的事物便被挤到了边缘。读书变成了“听书”，思考变成了“搜答案”，甚至连人与人之间的交往，也常常被简化为几条即时消息。表面上看，我们节省了大量时间，实际上却可能失去了深入理解的能力，以及在缓慢过程中才能体会到的乐趣。\n真正有价值的东西，往往急不得。一坛好酒需要时间发酵，一门手艺需要反复打磨，一个人的成长更需要经历挫折与等待。所谓“慢”，并不是消极拖延，而是尊重事物发展的规律，在浮躁中保持一份定力。懂得慢下来的人，才能在这个喧嚣的世界里听清自己内心的声音，也才更有可能抵达真正想去的地方。',
+      [
+        {
+          prompt: 'Theo đoạn 1, trong thời đại theo đuổi hiệu quả, “nhanh” đã trở thành gì?',
+          options: ['Một đức tính gần như không cần bàn cãi', 'Một thói quen đáng phê phán', 'Một mục tiêu không thể đạt được', 'Một tiêu chuẩn chỉ dành cho công nghệ'],
+          answer: 0,
+          explanation: '“快”几乎成了一种不容置疑的美德 = “nhanh” gần như đã trở thành một đức tính không thể nghi ngờ.',
+        },
+        {
+          prompt: 'Khi tốc độ trở thành tiêu chuẩn duy nhất, điều gì có thể xảy ra theo tác giả?',
+          options: ['Nhiều thứ cần thời gian lắng đọng bị gạt ra bên lề; con người có thể mất khả năng hiểu sâu', 'Con người nhất định sẽ trở nên thông minh hơn', 'Mọi người sẽ có nhiều thời gian rảnh hơn', 'Việc đọc sách sẽ trở nên phổ biến hơn'],
+          answer: 0,
+          explanation: '许多需要时间沉淀的事物便被挤到了边缘…却可能失去了深入理解的能力.',
+        },
+        {
+          prompt: 'Theo tác giả, “chậm” có nghĩa là gì?',
+          options: ['Trì hoãn một cách tiêu cực', 'Tôn trọng quy luật phát triển và giữ sự bình tĩnh giữa sự nóng vội', 'Từ bỏ mọi mục tiêu hiệu quả', 'Sống tách biệt khỏi xã hội hiện đại'],
+          answer: 1,
+          explanation: '所谓“慢”，并不是消极拖延，而是尊重事物发展的规律，在浮躁中保持一份定力.',
+        },
+      ],
+    ),
+    readSet(
+      'Trí tuệ nhân tạo và sáng tạo',
+      '近年来，人工智能在写作、绘画、作曲等领域的表现令人惊叹。输入几个关键词，几秒钟之内就能生成一篇结构完整的文章或一幅颇具美感的画作。于是，有人开始担忧：人类的创造力是否终将被机器取代？\n这种担忧并非毫无根据。人工智能的强项在于学习和模仿。它可以从海量数据中迅速找到规律，并组合出符合人类审美的作品。然而，真正的创造往往源于对现实的困惑、对生活的热爱以及表达自我的强烈愿望。李白写下“举头望明月，低头思故乡”，不是因为月亮这个意象出现得不够多，而是因为他那一刻真真切切地思念着远方的家。\n更重要的是，创造力不仅体现在结果上，也体现在提出问题、打破常规和承担后果的过程中。机器可以给出无数种答案，却很难替人类决定哪一个问题值得追问。因此，与其担心被取代，不如思考如何与人工智能协作：把重复性的劳动交给机器，把判断、想象和情感留给自己。毕竟，技术可以拓展表达的边界，但表达的动机，始终来自人心。',
+      [
+        {
+          prompt: 'Vì sao tác giả nhắc đến bài thơ của Lý Bạch?',
+          options: ['Để chứng minh sáng tạo chân chính bắt nguồn từ tình cảm chân thật, không chỉ là tổ hợp hình ảnh', 'Để so sánh tài năng thơ ca giữa các thời đại', 'Để phê bình thơ cổ thiếu sáng tạo', 'Để giải thích cách máy móc học thơ'],
+          answer: 0,
+          explanation: '真正的创造往往源于对现实的困惑、对生活的热爱以及表达自我的强烈愿望…因为他那一刻真真切切地思念着远方的家.',
+        },
+        {
+          prompt: 'Theo tác giả, điều gì máy móc khó làm thay con người?',
+          options: ['Tìm ra quy luật từ lượng dữ liệu lớn', 'Tạo ra một bức tranh có tính thẩm mỹ', 'Quyết định vấn đề nào đáng đặt ra và giữ vai trò của phán đoán, tưởng tượng, cảm xúc', 'Viết một bài viết có cấu trúc hoàn chỉnh'],
+          answer: 2,
+          explanation: '机器可以给出无数种答案，却很难替人类决定哪一个问题值得追问…把判断、想象和情感留给自己.',
+        },
+        {
+          prompt: 'Thái độ của tác giả đối với trí tuệ nhân tạo là gì?',
+          options: ['Lo sợ máy móc sẽ hoàn toàn thay thế con người', 'Phủ nhận mọi giá trị của trí tuệ nhân tạo', 'Không quan tâm đến sự phát triển của công nghệ', 'Chủ trương hợp tác: giao việc lặp lại cho máy, giữ phán đoán và cảm xúc cho con người'],
+          answer: 3,
+          explanation: '与其担心被取代，不如思考如何与人工智能协作：把重复性的劳动交给机器，把判断、想象和情感留给自己.',
+        },
+      ],
+    ),
+  ],
+  writing: [
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['一个', '人', '若', '想', '取得', '成功', '，', '除了', '努力', '之外', '，', '还', '需要', '抓住', '机遇', '。'],
+      '一个人若想取得成功，除了努力之外，还需要抓住机遇。Một người nếu muốn thành công, ngoài nỗ lực ra còn cần nắm bắt cơ hội.',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['面对', '激烈', '的', '竞争', '，', '我们', '只有', '不断', '学习', '，', '才', '能', '立于不败之地', '。'],
+      '面对激烈的竞争，我们只有不断学习，才能立于不败之地。Đối mặt với cạnh tranh khốc liệt, chúng ta chỉ có không ngừng học hỏi mới đứng vững không thua.',
+    ),
+    translation({
+      prompt: 'Dịch sang tiếng Trung: “Chỉ khi chúng ta thực sự lắng nghe và thấu hiểu người khác, chúng ta mới có thể xây dựng được những mối quan hệ dựa trên sự tin cậy và tôn trọng lẫn nhau.”',
+      keywords: [
+        { label: 'chỉ khi', any: ['只有', '唯有'] },
+        { label: 'thực sự', any: ['真正', '真诚', '真心'] },
+        { label: 'lắng nghe', any: ['倾听', '聆听', '听取'] },
+        { label: 'thấu hiểu', any: ['理解', '体谅', '懂得'] },
+        { label: 'người khác', any: ['别人', '他人', '对方'] },
+        { label: 'mới có thể', any: ['才', '方能'] },
+        { label: 'xây dựng', any: ['建立', '构建', '营造'] },
+        { label: 'dựa trên', any: ['基于', '以', '建立在'] },
+        { label: 'lẫn nhau', any: ['相互', '互相', '彼此'] },
+        { label: 'tin cậy', any: ['信任', '信赖'] },
+        { label: 'tôn trọng', any: ['尊重'] },
+        { label: 'mối quan hệ', any: ['关系'] },
+      ],
+      patterns: [
+        { label: 'Cấu trúc 只有…才…', parts: [['只有', '唯有'], ['才', '方能']] },
+        { label: 'Cấu trúc 建立 + 关系', parts: [['建立', '构建', '营造'], ['关系']] },
+        { label: 'Cụm từ 相互信任和尊重', parts: [['相互', '互相', '彼此'], ['信任', '信赖'], ['尊重']] },
+      ],
+      minChars: 24,
+      idealChars: 36,
+      sampleAnswer: '只有当我们真正倾听并理解别人时，才能建立起基于相互信任和尊重的关系。',
+      explanation: '只有…才… nhấn mạnh điều kiện duy nhất. 基于 = dựa trên; 相互信任和尊重 = tin cậy và tôn trọng lẫn nhau.',
+    }),
+    essay({
+      prompt: 'Viết đoạn văn nghị luận khoảng 150 chữ Hán: “Trong thời đại trí tuệ nhân tạo, việc học ngoại ngữ có còn cần thiết không?” Nêu rõ quan điểm của bạn và ít nhất hai luận cứ.',
+      hint: 'Gợi ý: dùng 诚然/虽然…但是…, 不仅…也… và 只有…才…; đưa ra ít nhất hai luận cứ và một kết luận rõ ràng.',
+      keywords: [
+        { label: 'trí tuệ nhân tạo', any: ['人工智能', '机器翻译', '翻译软件', '翻译工具', '技术'] },
+        { label: 'ngoại ngữ', any: ['外语', '语言', '汉语', '中文', '英语'] },
+        { label: 'học / sử dụng', any: ['学习', '掌握', '使用', '交流', '沟通'] },
+        { label: 'lập luận', any: ['首先', '其次', '一方面', '另一方面', '因为', '例如', '比如', '不可否认', '诚然', '然而', '总之', '因此', '更重要的是'] },
+        { label: 'kết luận', any: ['总之', '因此', '所以', '我认为', '可见', '不可缺少', '不可替代', '重要', '必要', '助手'] },
+      ],
+      patterns: [
+        { label: 'Cấu trúc 诚然/虽然…但是…', parts: [['虽然', '尽管', '诚然', '不可否认'], ['但是', '然而', '但', '可是']] },
+        { label: 'Cấu trúc 不仅…也/而且…', parts: [['不仅', '不但', '一方面', '既'], ['而且', '也', '更', '还', '另一方面']] },
+        { label: 'Cấu trúc 只有…才…', parts: [['只有', '只要'], ['才', '就', '方能']] },
+      ],
+      connectors: ['首先', '其次', '再次', '此外', '更重要的是', '因此', '所以', '总之', '诚然', '然而', '但是', '不可否认', '一方面', '另一方面', '毕竟', '可见'],
+      minChars: 130,
+      idealChars: 170,
+      minSentences: 6,
+      sampleAnswer: '有人认为，随着人工智能和翻译软件的普及，学习外语已经不再重要。对此，我不敢苟同。诚然，技术可以帮我们快速翻译简单的句子，但是语言不仅是交流的工具，也承载着文化、思维方式和情感。首先，机器翻译很难准确传达言外之意，在正式谈判或深入交流中，一句不恰当的翻译就可能造成误解。其次，学习一门外语能让我们直接阅读原版书籍、理解不同文化的视角，这种收获是翻译软件无法替代的。更重要的是，在与人交往时，愿意努力学习对方的语言本身就体现了一种尊重。因此，我认为人工智能应当成为学习外语的助手，而不是放弃学习的理由。只有把技术工具与人的思考结合起来，我们才能真正掌握一门语言。',
+      explanation: 'Bài mẫu thể hiện rõ: mở bài nêu quan điểm → 诚然…但是… thừa nhận mặt hợp lý của đối phương → 首先/其次/更重要的是 triển khai luận cứ → 因此 kết luận → 只有…才… khẳng định lại. Hãy dùng từ nối và cấu trúc phức để tăng tính thuyết phục.',
+    }),
+  ],
+};

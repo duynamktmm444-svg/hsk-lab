@@ -1,0 +1,265 @@
+import type { RawLevelContent } from './types';
+import { essay, fill, listen, order, readSet, s, translation } from './types';
+
+export const hsk8Content: RawLevelContent = {
+  vocab: [
+    s(
+      'Chọn thành ngữ thích hợp: 面对复杂多变的舆论环境，媒体更应坚守职业操守，不能为了流量而____，传播未经核实的信息。',
+      ['推波助澜', '捕风捉影', '随波逐流', '明哲保身'],
+      1,
+      '捕风捉影 = bắt gió bắt bóng, suy đoán không có căn cứ. 推波助澜 = đẩy thuyền theo sóng (xúi giục); 随波逐流 = a dua theo dòng; 明哲保身 = khôn khéo giữ mình.',
+    ),
+    s(
+      'Chọn từ thích hợp: 这部学术专著立论严谨、资料翔实，但在语言表达上略显____，普通读者读起来不免吃力。',
+      ['通俗', '晦涩', '流畅', '生动'],
+      1,
+      '晦涩 = tối nghĩa, khó hiểu. 通俗 = bình dị dễ hiểu; 流畅 = trôi chảy; 生动 = sinh động.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 这项研究填补了该领域的空白，其学术价值____。',
+      ['不可一世', '不以为然', '不足为奇', '不言而喻'],
+      3,
+      '不言而喻 = không cần nói cũng hiểu, rõ ràng. 不可一世 = kiêu ngạo; 不以为然 = không cho là đúng; 不足为奇 = không có gì lạ.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 在公共政策讨论中，我们应当警惕那些____的论断，它们往往用个别案例代替整体事实。',
+      ['面面俱到', '以偏概全', '实事求是', '无懈可击'],
+      1,
+      '以偏概全 = lấy cái bộ phận để khái quát cái toàn thể. 面面俱到 = chu đáo mọi mặt; 实事求是 = thực sự cầu thị; 无懈可击 = không sơ hở.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 面对突如其来的危机，管理者必须保持清醒，____，迅速作出科学决策。',
+      ['随声附和', '优柔寡断', '审时度势', '一意孤行'],
+      2,
+      '审时度势 = xem thời thế, cân nhắc tình hình. 随声附和 = hùa theo; 优柔寡断 = thiếu quyết đoán; 一意孤行 = cố chấp làm theo ý mình.',
+    ),
+    s(
+      'Chọn từ thích hợp: 任何试图____历史真相的行为，都是对人类良知的践踏。',
+      ['修改', '改动', '篡改', '更换'],
+      2,
+      '篡改 = xuyên tạc, sửa đổi trái phép (thường với 历史、事实、经典). 修改/改动 trung tính; 更换 = thay thế.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 这篇时评笔锋犀利，____，直指问题的要害。',
+      ['入木三分', '隔靴搔痒', '空洞无物', '人云亦云'],
+      0,
+      '入木三分 = sâu sắc, thấm thía. 隔靴搔痒 = gãi ngứa ngoài ủng (không trúng vấn đề); 空洞无物 = rỗng tuếch; 人云亦云 = nói theo người khác.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 随着数字经济的兴起，传统产业面临____的挑战，同时也迎来了转型升级的机遇。',
+      ['一如既往', '前所未有', '司空见惯', '微不足道'],
+      1,
+      '前所未有 = chưa từng có. 一如既往 = như mọi khi; 司空见惯 = quen mắt; 微不足道 = không đáng kể.',
+    ),
+  ],
+  grammar: [
+    s(
+      'Chọn từ đúng: ____ 从短期看会带来一定阵痛，但从长远看有利于经济结构的优化升级，这项改革势在必行。',
+      ['固然', '既然', '只有', '不论'],
+      0,
+      '固然…但… = tuy rằng… nhưng…, thừa nhận một mặt rồi chuyển sang mặt quan trọng hơn.',
+    ),
+    s(
+      'Câu nào sau đây đúng ngữ pháp?',
+      [
+        '通过这次跨学科的合作，使研究团队在短时间内取得了突破性进展。',
+        '随着数字技术的迅猛发展，让人们的生活方式发生了深刻变化。',
+        '这项研究不仅揭示了问题的成因，而且提出了切实可行的解决方案。',
+        '能否建立有效的监管机制，是保障平台经济健康发展的重要保证。',
+      ],
+      2,
+      'A, B thiếu chủ ngữ do “通过/随着…使/让…”. D mắc lỗi hai mặt – một mặt (“能否” >< “是…保证”). C đúng và dùng 不仅…而且… chuẩn.',
+    ),
+    s(
+      'Chọn liên từ phù hợp: 诚信是市场经济的基石。____ 失去诚信，企业 ____ 难以在激烈的竞争中立足。',
+      ['只有…才…', '一旦…就…', '纵然…也…', '尚且…何况…'],
+      1,
+      '一旦…就… = một khi… thì…, diễn tả điều kiện giả định có hệ quả tất yếu.',
+    ),
+    s(
+      'Câu nào sau đây KHÔNG mắc lỗi ngữ pháp?',
+      [
+        '为了防止此类事故不再发生，学校加强了安全教育。',
+        '这次会议大约有五十人左右参加。',
+        '是否具备创新能力，是一个人取得成功的重要条件。',
+        '他那种忘我工作的精神，值得我们每一个人学习。',
+      ],
+      3,
+      'A sai vì “防止…不再” phủ định kép; B sai vì “大约…左右” trùng nghĩa; C sai vì “是否” (hai mặt) không tương ứng “重要条件” (một mặt).',
+    ),
+    fill(
+      'Điền một chữ Hán: 这部作品之所以感人至深，____ 在于它真实地反映了普通人的喜怒哀乐。',
+      ['就'],
+      '就在于 = chính là ở chỗ…, dùng để giải thích nguyên nhân/điểm cốt lõi.',
+    ),
+    fill(
+      'Điền một chữ Hán: ____ 于历史条件所限，这一理论难免存在局限性。',
+      ['由', '鉴', '基'],
+      '由于/鉴于/基于历史条件所限 = do/xét thấy/dựa trên sự hạn chế của điều kiện lịch sử.',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['真正', '的', '文化', '自信', '不是', '靠', '口号', '喊', '出来', '的', '，', '而是', '建立', '在', '对', '自身', '文化', '深入', '理解', '的', '基础', '之上', '。'],
+      '真正的文化自信不是靠口号喊出来的，而是建立在对自身文化深入理解的基础之上。',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['在', '信息', '高度', '发达', '的', '今天', '，', '我们', '更', '需要', '的', '不是', '更多', '的', '信息', '，', '而是', '辨别', '信息', '的', '能力', '。'],
+      '在信息高度发达的今天，我们更需要的不是更多的信息，而是辨别信息的能力。',
+    ),
+  ],
+  listening: [
+    listen(
+      '女：近年来，不少高校取消了部分专业的论文发表硬性要求，您怎么看？\n男：这并不意味着降低学术标准，而是对评价体系的一种纠偏。不同学科的研究规律不同，用同一把尺子去衡量所有人，本身就不科学。真正的学术水平，应该由同行根据成果的质量来判断，而不是由期刊的数量来决定。',
+      'Người đàn ông đánh giá thế nào về việc một số trường đại học bỏ yêu cầu cứng về công bố bài báo?',
+      ['Là hạ thấp tiêu chuẩn học thuật', 'Là điều chỉnh hệ thống đánh giá, không hạ chuẩn; nên đánh giá bằng chất lượng và giới đồng nghiệp', 'Là bước lùi của giáo dục đại học', 'Nên áp dụng cho mọi ngành mà không cần phân biệt'],
+      1,
+      '并不意味着降低学术标准，而是对评价体系的一种纠偏…由同行根据成果的质量来判断，而不是由期刊的数量来决定.',
+    ),
+    listen(
+      '男：为什么现在越来越多的城市提出建设“儿童友好型城市”？\n女：因为一座城市对儿童是否友好，直接反映了它的公共服务水平和文明程度。过去城市规划更多考虑车辆和GDP，孩子的活动空间被不断压缩。现在把儿童的需求纳入考量，比如安全的步行道、社区游乐场、母婴设施，其实最终受益的是所有居民。',
+      'Theo người phụ nữ, vì sao xây dựng thành phố thân thiện với trẻ em lại có lợi cho tất cả cư dân?',
+      ['Vì trẻ em chiếm phần lớn dân số đô thị', 'Vì nó giúp tăng trưởng GDP nhanh hơn', 'Vì nhu cầu của trẻ gắn với dịch vụ công và không gian sống, cải thiện là môi trường chung cùng hưởng lợi', 'Vì nó giảm bớt nhu cầu sử dụng ô tô cá nhân'],
+      2,
+      '把儿童的需求纳入考量…其实最终受益的是所有居民 = đưa nhu cầu của trẻ vào quy hoạch… cuối cùng tất cả cư dân đều được hưởng lợi.',
+    ),
+    listen(
+      '女：有人说，人工智能时代，翻译这个职业很快就会消失，您同意吗？\n男：我不同意这种简单化的判断。机器翻译在处理日常、标准化的文本时确实效率惊人，但文学翻译、法律文书、外交场合的翻译，涉及大量文化背景、情感色彩和言外之意，需要译者的判断与创造。未来被淘汰的不是翻译，而是只会机械转换文字的译者。',
+      'Quan điểm của người đàn ông về nghề dịch thuật trong thời đại AI là gì?',
+      ['Nghề dịch chắc chắn sẽ biến mất hoàn toàn', 'Máy móc sẽ thay thế cả dịch văn học và ngoại giao', 'AI sẽ thay thế dịch giả chỉ biết chuyển đổi máy móc, còn dịch thuật chuyên sâu vẫn cần phán đoán và sáng tạo của con người', 'Dịch giả nên chuyển sang làm lập trình'],
+      2,
+      '未来被淘汰的不是翻译，而是只会机械转换文字的译者…需要译者的判断与创造.',
+    ),
+    listen(
+      '男：您一直致力于传统村落的保护，最大的困难是什么？\n女：最大的困难不是没钱，而是缺乏对本地文化的尊重和认同。有些地方一提到开发，就想着把老房子拆掉建仿古街，把村民迁走做成景区。结果外表看起来古色古香，实际上原有社区已经解体，文化也就成了没有灵魂的空壳。',
+      'Theo người phụ nữ, khó khăn lớn nhất trong việc bảo vệ làng cổ là gì?',
+      ['Thiếu vốn đầu tư', 'Người dân không muốn bảo vệ nhà cũ', 'Thiếu tôn trọng và đồng thuận với văn hóa bản địa, khiến cộng đồng tan rã và văn hóa thành “vỏ rỗng”', 'Không có du khách đến tham quan'],
+      2,
+      '最大的困难不是没钱，而是缺乏对本地文化的尊重和认同…原有社区已经解体，文化也就成了没有灵魂的空壳.',
+    ),
+    listen(
+      '女：你在报告中提到“算法推荐可能加剧社会分歧”，能具体解释一下吗？\n男：算法为了提高用户黏性，往往优先推荐能引发强烈情绪的内容。人在愤怒或恐惧时更容易点击、转发，于是这些内容被不断放大，温和理性的声音被淹没。更麻烦的是，不同群体看到的信息越来越不一样，彼此连共同的事实基础都难以形成，对话自然变得困难。',
+      'Cơ chế nào khiến thuật toán có thể làm gia tăng chia rẽ xã hội?',
+      ['Thuật toán cấm người dùng đọc tin tức', 'Thuật toán ưu tiên nội dung cảm xúc mạnh để giữ chân người dùng, khiến các nhóm thấy thông tin khác nhau và mất nền tảng sự thật chung', 'Thuật toán chỉ hiển thị quảng cáo thương mại', 'Người dùng cố tình không chia sẻ tin tức'],
+      1,
+      '优先推荐能引发强烈情绪的内容…不同群体看到的信息越来越不一样，彼此连共同的事实基础都难以形成.',
+    ),
+    listen(
+      '男：这次你放弃大城市的优厚待遇，回到家乡做乡村教师，后悔过吗？\n女：说实话，刚回来时确实有过落差。但当我看到孩子们因为我的课第一次对外面的世界产生向往，看到他们一点点变得自信，我就明白，有些价值是不能用收入来衡量的。教育本来就不是一场短跑，而是一代人影响另一代人的漫长过程。',
+      'Cô giáo đã vượt qua cảm giác hụt hẫng ban đầu như thế nào?',
+      ['Bằng cách so sánh thu nhập với bạn bè', 'Bằng cách xin chuyển về thành phố', 'Khi thấy học sinh thay đổi và nhận ra có những giá trị không đo bằng thu nhập; giáo dục là quá trình lâu dài', 'Bằng cách từ bỏ công việc giảng dạy'],
+      2,
+      '看到孩子们…变得自信，我就明白，有些价值是不能用收入来衡量的。教育本来就不是一场短跑，而是一代人影响另一代人的漫长过程.',
+    ),
+  ],
+  reading: [
+    readSet(
+      'Giá trị của giáo dục khai phóng',
+      '现代大学教育常常面临一个两难：一方面，社会希望毕业生具备立竿见影的专业技能，能够迅速适应岗位需求；另一方面，真正决定一个人能走多远的，往往是批判性思维、沟通能力、审美趣味以及对人类处境的理解，而这些素养很难在短期内被量化。于是，当就业压力增大时，人文学科往往首当其冲，被视为“无用之学”。\n然而，把教育的价值等同于起薪高低，未免过于短视。技术更新迭代的速度越来越快，今天热门的技能，几年后可能就被自动化取代；相比之下，那些看似“无用”的通识教育，恰恰为个体提供了理解变化、迁移知识和重新学习的能力。一个受过良好通识教育的人，未必立刻擅长某项具体工作，但更有可能在职业生涯的数次转折中保持清醒，不被一时的潮流裹挟。\n这当然不是说专业教育不重要。没有扎实的专业训练，通识教育也容易流于空谈。问题的关键在于，大学不应把自己办成职业培训班，而应帮助学生建立专业知识与广阔世界之间的联系。唯有如此，教育才能既回应现实的就业需求，又守护人的长远发展。',
+      [
+        {
+          prompt: '“两难” mà giáo dục đại học hiện đại gặp phải là gì?',
+          options: ['Giữa yêu cầu kỹ năng chuyên môn ngắn hạn của xã hội và những tố chất lâu dài khó định lượng', 'Giữa việc dạy lý thuyết và việc xây thêm ký túc xá', 'Giữa việc tuyển sinh nhiều hơn và việc tăng học phí', 'Giữa nghiên cứu khoa học tự nhiên và khoa học xã hội'],
+          answer: 0,
+          explanation: '一方面，社会希望毕业生具备立竿见影的专业技能…另一方面，真正决定一个人能走多远的，往往是批判性思维…而这些素养很难在短期内被量化.',
+        },
+        {
+          prompt: 'Vì sao tác giả cho rằng đánh đồng giá trị giáo dục với mức lương khởi điểm là thiển cận?',
+          options: ['Vì lương khởi điểm không bao giờ được công bố', 'Vì công nghệ thay đổi nhanh, kỹ năng “hot” dễ bị tự động hóa thay thế, còn giáo dục khai phóng cho năng lực hiểu và học lại', 'Vì mọi sinh viên đều nên trở thành nhà nghiên cứu', 'Vì bằng cấp quan trọng hơn kỹ năng thực tế'],
+          answer: 1,
+          explanation: '技术更新迭代的速度越来越快，今天热门的技能，几年后可能就被自动化取代；…通识教育…提供了理解变化、迁移知识和重新学习的能力.',
+        },
+        {
+          prompt: 'Quan điểm của tác giả về giáo dục chuyên môn và giáo dục khai phóng là gì?',
+          options: ['Nên thay thế hoàn toàn giáo dục chuyên môn bằng giáo dục khai phóng', 'Giáo dục chuyên môn là quan trọng nhất, khai phóng chỉ là trang trí', 'Không phủ định chuyên môn; chuyên môn vững là nền tảng, nhưng đại học không nên chỉ là lớp đào tạo nghề', 'Cả hai đều không cần thiết nếu sinh viên tự học trực tuyến'],
+          answer: 2,
+          explanation: '这当然不是说专业教育不重要…大学不应把自己办成职业培训班，而应帮助学生建立专业知识与广阔世界之间的联系.',
+        },
+      ],
+    ),
+    readSet(
+      'Khoa học và sự bất định',
+      '公众常常期待科学给出确定无疑的答案，但科学研究的本质恰恰是与不确定性打交道。一项结论的可靠性，往往取决于样本大小、实验设计、统计方法以及可重复性等多种因素。遗憾的是，在信息传播过程中，这些限定条件常常被省略，复杂的研究结果被压缩成一句耸人听闻的标题，于是“最新研究表明”几乎成了吸引点击的万能开场白。\n这种简化带来的后果不容小觑。当相互矛盾的研究结论轮流出现在新闻中时，公众容易产生两种极端反应：要么对科学全盘怀疑，认为“专家的话也不可信”；要么只挑选符合自己已有立场的结论，把科学当作支持偏见的工具。前者消解了知识的权威，后者则把权威变成了盲从的理由，二者都背离了科学精神。\n科学精神的核心，不是相信某个结论永远正确，而是承认知识可以被修正，并愿意根据新的证据改变看法。因此，科学传播不能只满足于发布结论，更要向公众展示得出结论的过程、证据的强度以及尚未解决的问题。一个具备科学素养的社会，不是人人都成为科学家，而是人人都懂得区分“证据支持”与“个人猜测”，并在面对未知时保持审慎与开放。',
+      [
+        {
+          prompt: 'Theo đoạn 1, vì sao những tiêu đề kiểu “Nghiên cứu mới nhất cho thấy” dễ gây hiểu lầm?',
+          options: ['Vì chúng dùng quá nhiều thuật ngữ chuyên môn', 'Vì chúng bỏ qua các điều kiện giới hạn như cỡ mẫu, thiết kế, thống kê, khả năng lặp lại và đơn giản hóa kết quả phức tạp', 'Vì chúng luôn do các nhà khoa học tự viết', 'Vì chúng chỉ xuất hiện trên tạp chí học thuật'],
+          answer: 1,
+          explanation: '这些限定条件常常被省略，复杂的研究结果被压缩成一句耸人听闻的标题.',
+        },
+        {
+          prompt: 'Hai phản ứng cực đoan trước các kết luận nghiên cứu mâu thuẫn là gì?',
+          options: ['Ủng hộ mọi kết luận và phản đối mọi tạp chí', 'Tin vào khoa học và tin vào tôn giáo', 'Hoặc nghi ngờ toàn bộ khoa học, hoặc chỉ chọn kết luận hợp với lập trường sẵn có — cả hai đều xa rời tinh thần khoa học', 'Đọc bản gốc và đọc bản dịch'],
+          answer: 2,
+          explanation: '要么对科学全盘怀疑…要么只挑选符合自己已有立场的结论…二者都背离了科学精神.',
+        },
+        {
+          prompt: 'Theo tác giả, truyền thông khoa học nên làm gì?',
+          options: ['Chỉ công bố kết luận cuối cùng cho ngắn gọn', 'Tránh đưa tin về những vấn đề chưa có kết luận', 'Để mỗi công dân tự trở thành nhà khoa học', 'Không chỉ công bố kết luận mà còn trình bày quá trình, độ mạnh của bằng chứng và những vấn đề chưa giải quyết'],
+          answer: 3,
+          explanation: '科学传播不能只满足于发布结论，更要向公众展示得出结论的过程、证据的强度以及尚未解决的问题.',
+        },
+      ],
+    ),
+  ],
+  writing: [
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['真正', '的', '文化', '自信', '不是', '靠', '口号', '喊', '出来', '的', '，', '而是', '建立', '在', '对', '自身', '文化', '深入', '理解', '的', '基础', '之上', '。'],
+      '真正的文化自信不是靠口号喊出来的，而是建立在对自身文化深入理解的基础之上。',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['在', '信息', '高度', '发达', '的', '今天', '，', '我们', '更', '需要', '的', '不是', '更多', '的', '信息', '，', '而是', '辨别', '信息', '的', '能力', '。'],
+      '在信息高度发达的今天，我们更需要的不是更多的信息，而是辨别信息的能力。',
+    ),
+    translation({
+      prompt: 'Dịch sang tiếng Trung: “Trước những thách thức toàn cầu như biến đổi khí hậu và cạn kiệt tài nguyên, không quốc gia nào có thể đứng ngoài cuộc; chỉ thông qua hợp tác và chia sẻ trách nhiệm, chúng ta mới có thể để lại cho thế hệ mai sau một hành tinh đáng sống.”',
+      keywords: [
+        { label: 'thách thức toàn cầu', any: ['全球性挑战', '全球挑战', '全球性问题', '全球性难题'] },
+        { label: 'biến đổi khí hậu', any: ['气候变化', '气候变暖'] },
+        { label: 'cạn kiệt tài nguyên', any: ['资源枯竭', '能源枯竭', '资源短缺', '资源耗尽'] },
+        { label: 'không quốc gia nào', any: ['没有任何一个国家', '没有一个国家', '任何国家', '没有哪个国家'] },
+        { label: 'đứng ngoài cuộc', any: ['独善其身', '置身事外', '袖手旁观', '置之度外', '幸免'] },
+        { label: 'chỉ thông qua', any: ['只有通过', '唯有通过', '只有', '唯有'] },
+        { label: 'hợp tác', any: ['合作', '携手', '协作'] },
+        { label: 'chia sẻ trách nhiệm', any: ['共担责任', '分担责任', '共同承担责任', '责任共担', '承担共同责任'] },
+        { label: 'mới có thể', any: ['才能', '才', '方能'] },
+        { label: 'thế hệ mai sau', any: ['子孙后代', '后代', '下一代', '后人'] },
+        { label: 'hành tinh đáng sống', any: ['宜居的星球', '宜居星球', '宜居的地球', '美好家园', '可持续'] },
+      ],
+      patterns: [
+        { label: 'Cụm từ 面对…挑战', parts: [['面对', '在'], ['挑战', '问题', '难题']] },
+        { label: 'Cấu trúc 没有…能够独善其身', parts: [['没有', '任何'], ['独善其身', '置身事外', '袖手旁观', '幸免']] },
+        { label: 'Cấu trúc 只有…才…', parts: [['只有', '唯有'], ['才', '方能']] },
+        { label: 'Cụm từ 通过合作', parts: [['通过', '以'], ['合作', '携手', '协作', '共同努力']] },
+      ],
+      minChars: 38,
+      idealChars: 56,
+      sampleAnswer: '面对气候变化、资源枯竭等全球性挑战，没有任何一个国家能够独善其身；只有通过合作与共担责任，我们才能为子孙后代留下一个宜居的星球。',
+      explanation: 'Câu có ba tầng: hoàn cảnh (面对…挑战) → nhấn mạnh tính tất yếu (没有…能够独善其身) → giải pháp và mục tiêu (只有通过…才能…). 独善其身 mang sắc thái trang trọng, phù hợp văn viết.',
+    }),
+    essay({
+      prompt: 'Viết đoạn văn nghị luận khoảng 200 chữ Hán: “Giáo dục đại học nên ưu tiên đào tạo kỹ năng nghề nghiệp hay bồi dưỡng tư duy phản biện và tầm nhìn rộng?” Trình bày quan điểm của bạn.',
+      hint: 'Gợi ý: dùng 不可否认/固然…然而…, 不仅…也… và 只有…才…; có ít nhất hai luận cứ và một kết luận.',
+      keywords: [
+        { label: 'giáo dục đại học', any: ['大学教育', '高等教育', '大学', '高校'] },
+        { label: 'kỹ năng nghề nghiệp', any: ['职业技能', '专业技能', '职业培训', '技能', '就业', '岗位', '谋生'] },
+        { label: 'tư duy phản biện / tầm nhìn', any: ['批判性思维', '独立思考', '通识教育', '人文素养', '视野', '眼界', '思考能力', '判断'] },
+        { label: 'lập luận', any: ['首先', '其次', '一方面', '另一方面', '固然', '诚然', '因为', '例如', '比如', '然而', '因此', '更重要的是', '不可否认'] },
+        { label: 'kết luận', any: ['总之', '因此', '所以', '我认为', '关键在于', '只有', '平衡', '兼顾', '结合起来'] },
+      ],
+      patterns: [
+        { label: 'Cấu trúc 不可否认/固然…然而…', parts: [['固然', '诚然', '不可否认', '虽然', '尽管'], ['但是', '然而', '但', '可是']] },
+        { label: 'Cấu trúc 不仅…也…', parts: [['不仅', '不但', '一方面', '既'], ['而且', '也', '更', '另一方面', '还']] },
+        { label: 'Cấu trúc 只有…才…', parts: [['只有', '只要', '唯有'], ['才', '就', '方能']] },
+      ],
+      connectors: ['不可否认', '固然', '然而', '首先', '其次', '更重要的是', '因此', '所以', '总之', '一方面', '另一方面', '毕竟', '只有', '不仅', '反之'],
+      minChars: 165,
+      idealChars: 220,
+      minSentences: 6,
+      sampleAnswer: '我认为，大学教育既不能沦为职业培训所，也不应脱离现实空谈理想，而应在专业能力与通识素养之间寻求平衡。不可否认，掌握扎实的专业技能是毕业生立足社会的基础。没有过硬的本领，再宏大的理想也难以落地。然而，技术革新日新月异，许多具体技能在几年内就可能过时。如果大学只教会学生操作某种工具，他们一旦离开熟悉的岗位，便可能陷入被动。相比之下，批判性思维、沟通表达和跨学科视野，能帮助人在陌生的环境中重新学习、独立判断。更重要的是，大学肩负着培养公民的使命。一个善于思考、懂得理解他人的毕业生，不仅能更好地工作，也能更负责任地参与公共生活。因此，高等教育应当把专业训练与通识教育结合起来。只有这样，学生才能既有谋生的本领，又有面对不确定未来的底气。',
+      explanation: 'Bài mẫu chọn lập trường dung hòa (平衡), thừa nhận vai trò của kỹ năng nghề bằng 不可否认, chuyển ý bằng 然而, bổ sung luận cứ bằng 更重要的是 và kết luận bằng 因此 + 只有…才…',
+    }),
+  ],
+};

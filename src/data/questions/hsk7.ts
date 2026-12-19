@@ -1,0 +1,261 @@
+import type { RawLevelContent } from './types';
+import { essay, fill, listen, order, readSet, s, translation } from './types';
+
+export const hsk7Content: RawLevelContent = {
+  vocab: [
+    s(
+      'Chọn thành ngữ thích hợp: 面对错综复杂的国际形势，各国应加强对话，____，共同应对挑战。',
+      ['同舟共济', '各自为政', '以邻为壑', '画地为牢'],
+      0,
+      '同舟共济 = cùng chung thuyền, cùng vượt qua khó khăn. 各自为政 = mạnh ai nấy làm; 以邻为壑 = đẩy khó khăn sang hàng xóm; 画地为牢 = tự giam mình trong khuôn khổ.',
+    ),
+    s(
+      'Chọn từ thích hợp: 他的演讲旁征博引、____，赢得了在场学者的阵阵掌声。',
+      ['夸夸其谈', '深入浅出', '故弄玄虚', '言不及义'],
+      1,
+      '深入浅出 = nội dung sâu sắc nhưng diễn đạt dễ hiểu. 夸夸其谈 = nói ba hoa; 故弄玄虚 = cố tình làm ra vẻ huyền bí; 言不及义 = nói không trúng ý.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 这项政策出台后，效果____，不仅改善了民生，也促进了经济发展。',
+      ['雪上加霜', '寥寥无几', '适得其反', '立竿见影'],
+      3,
+      '立竿见影 = có hiệu quả ngay lập tức. 雪上加霜 = thêm dầu vào lửa; 寥寥无几 = rất ít ỏi; 适得其反 = phản tác dụng.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 在科学研究中，任何____的做法都可能导致严重后果，我们必须严谨求实。',
+      ['一丝不苟', '实事求是', '急功近利', '精益求精'],
+      2,
+      '急功近利 = nóng vội mưu cầu lợi ích trước mắt; trái với “严谨求实”. 一丝不苟/精益求精 đều là thái độ tích cực; 实事求是 = thực sự cầu thị.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 他虽然年事已高，但思维依然敏捷，始终保持着____的心态，乐于接受新事物。',
+      ['墨守成规', '固步自封', '与时俱进', '抱残守缺'],
+      2,
+      '与时俱进 = tiến bộ theo thời đại. Ba thành ngữ còn lại đều mang nghĩa bảo thủ, không chịu đổi mới.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 由于忽视了潜在的风险，公司在这场危机中____，损失惨重。',
+      ['未雨绸缪', '措手不及', '胸有成竹', '稳操胜券'],
+      1,
+      '措手不及 = trở tay không kịp. 未雨绸缪 = phòng bệnh hơn chữa bệnh; 胸有成竹 = đã có kế hoạch trong lòng; 稳操胜券 = nắm chắc phần thắng.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 做学问需要____的积累，不能指望一蹴而就。',
+      ['日积月累', '一朝一夕', '立竿见影', '急于求成'],
+      0,
+      '日积月累 = tích lũy ngày tháng. 一蹴而就 = thành công trong một sớm một chiều; 一朝一夕 = một sớm một chiều; 急于求成 = nóng vội cầu thành.',
+    ),
+    s(
+      'Chọn thành ngữ thích hợp: 他的观点虽然新颖，但缺乏足够的证据支持，难免给人一种____的感觉。',
+      ['无懈可击', '入木三分', '牵强附会', '恰如其分'],
+      2,
+      '牵强附会 = gượng gạo, khiên cưỡng. 无懈可击 = không có sơ hở; 入木三分 = sâu sắc; 恰如其分 = thỏa đáng, đúng mức.',
+    ),
+  ],
+  grammar: [
+    s(
+      'Chọn từ đúng: ____ 人工智能技术如何发展，它都无法取代人类的情感与价值判断。',
+      ['不论', '尽管', '即使', '纵然'],
+      0,
+      '不论…如何…都… = dù… thế nào… cũng…; 即使/纵然 thường đi với 也, không đi với 都 trong cấu trúc này.',
+    ),
+    s(
+      'Chọn liên từ phù hợp: 这部纪录片 ____ 展现了自然之美，____ 引发了人们对生态保护的深刻反思。',
+      ['与其…不如…', '之所以…是因为…', '不仅…而且…', '哪怕…也…'],
+      2,
+      '不仅…而且… biểu thị quan hệ tăng tiến: không những… mà còn…',
+    ),
+    s(
+      'Câu nào sau đây đúng ngữ pháp?',
+      [
+        '通过加强国际合作，使各国能够共同应对气候变化带来的挑战。',
+        '能否有效治理环境污染，是关系到可持续发展能否实现的关键。',
+        '有效治理环境污染，是关系到可持续发展能否实现的关键。',
+        '随着城市化进程的加快，让许多历史建筑面临着被拆除的危险。',
+      ],
+      1,
+      'A và D mắc lỗi thiếu chủ ngữ do “通过/随着…使/让…”. C mắc lỗi hai mặt – một mặt (“有效治理” một mặt nhưng “能否实现” hai mặt). Chỉ B cân đối “能否…能否…”.',
+    ),
+    s(
+      'Chọn từ đúng: ____ 目前尚无确凿证据，我们不能轻易下结论。',
+      ['在', '鉴于', '关于', '对于'],
+      1,
+      '鉴于 = xét thấy, căn cứ vào (tình hình thực tế), thường dùng trong văn viết trang trọng.',
+    ),
+    fill(
+      'Điền một chữ Hán: 他的成功并非偶然，而是 ____ 于多年如一日的坚持。',
+      ['源'],
+      '源于 = bắt nguồn từ. 并非…而是… = không phải… mà là…',
+    ),
+    fill(
+      'Điền một chữ Hán: 他的观点 ____ 非毫无道理，但论据仍显不足。',
+      ['并'],
+      '并非 = không hẳn là, không phải là (nhấn mạnh phủ định trong văn viết).',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['一个', '民族', '的', '文化', '自信', '，', '首先', '来自', '对', '自身', '文化', '的', '深刻', '理解', '和', '真诚', '热爱', '。'],
+      '一个民族的文化自信，首先来自对自身文化的深刻理解和真诚热爱。Sự tự tin văn hóa của một dân tộc trước hết đến từ sự thấu hiểu sâu sắc và tình yêu chân thành đối với văn hóa của chính mình.',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['与其', '在', '抱怨', '中', '消耗', '精力', '，', '不如', '把', '时间', '投入', '到', '切实', '的', '行动', '中', '去', '。'],
+      '与其在抱怨中消耗精力，不如把时间投入到切实的行动中去。Thay vì tiêu hao sức lực trong than vãn, chi bằng đưa thời gian vào những hành động thiết thực.',
+    ),
+  ],
+  listening: [
+    listen(
+      '女：您如何评价年轻人“慢就业”的现象？\n男：我觉得不能一概而论。一方面，它反映出年轻人对职业发展有了更理性的思考，不愿意盲目就业；另一方面，也有人是因为害怕竞争而选择逃避。关键是要区分主动选择与被动拖延。',
+      'Thái độ của người đàn ông đối với hiện tượng “chậm có việc làm” là gì?',
+      ['Hoàn toàn ủng hộ', 'Hoàn toàn phản đối', 'Không thể đánh giá chung, cần phân biệt lựa chọn chủ động và trì hoãn bị động', 'Cho rằng đó chỉ là vấn đề của gia đình'],
+      2,
+      '不能一概而论…关键是要区分主动选择与被动拖延 = không thể đánh giá chung… điều quan trọng là phân biệt lựa chọn chủ động với trì hoãn bị động.',
+    ),
+    listen(
+      '男：为什么很多传统村落宁愿保持原样，也不愿意大规模开发旅游？\n女：旅游确实能带来收入，但一旦过度商业化，村落的原真性就会受到破坏。对很多村民来说，祖辈留下的生活方式本身就是最珍贵的财富，他们不希望它变成一场表演。',
+      'Vì sao nhiều làng truyền thống không muốn phát triển du lịch ồ ạt?',
+      ['Vì du lịch không mang lại thu nhập', 'Vì sợ thương mại hóa quá mức phá vỡ tính nguyên bản, biến lối sống thành màn trình diễn', 'Vì không có du khách đến thăm', 'Vì chính quyền cấm phát triển du lịch'],
+      1,
+      '一旦过度商业化，村落的原真性就会受到破坏…不希望它变成一场表演.',
+    ),
+    listen(
+      '女：读了这么多年书，你觉得最大的改变是什么？\n男：大概是学会了承认自己的无知。以前总觉得读书是为了找到标准答案，后来才明白，真正的教育是让你有能力提出更好的问题，并且在面对不确定性时依然保持思考。',
+      'Theo người nam, giáo dục thực sự mang lại điều gì?',
+      ['Một tấm bằng tốt để tìm việc', 'Khả năng ghi nhớ mọi đáp án chuẩn', 'Khả năng đặt câu hỏi tốt hơn và duy trì tư duy trước sự bất định', 'Sự tự tin rằng mình biết mọi thứ'],
+      2,
+      '真正的教育是让你有能力提出更好的问题，并且在面对不确定性时依然保持思考.',
+    ),
+    listen(
+      '男：现在很多城市都在建“口袋公园”，你怎么看？\n女：这是好事，但关键不在于建了多少，而在于是否真正回应了周边居民的需求。如果只是追求指标、千篇一律地种几棵树、摆几张长椅，最后很可能沦为摆设。',
+      'Người phụ nữ nhấn mạnh điều gì về “công viên túi áo”?',
+      ['Số lượng công viên là quan trọng nhất', 'Chất lượng và việc đáp ứng nhu cầu cư dân quan trọng hơn số lượng', 'Công viên nên được xây thật nhiều cho đủ chỉ tiêu', 'Không nên xây công viên trong thành phố'],
+      1,
+      '关键不在于建了多少，而在于是否真正回应了周边居民的需求…否则很可能沦为摆设.',
+    ),
+    listen(
+      '女：您认为文学在今天还有意义吗？\n男：当然有。科学告诉我们世界是什么样子，文学则让我们体验他人的生活，理解那些与我们不同的人。在一个信息越来越碎片化的时代，文学培养的共情能力尤其珍贵。',
+      'Theo người nam, văn học có giá trị đặc biệt gì trong thời đại thông tin phân mảnh?',
+      ['Giúp con người ghi nhớ nhiều dữ kiện khoa học hơn', 'Nuôi dưỡng năng lực đồng cảm, giúp ta hiểu những người khác mình', 'Thay thế hoàn toàn khoa học tự nhiên', 'Giúp con người tránh xa mọi thông tin'],
+      1,
+      '文学则让我们体验他人的生活，理解那些与我们不同的人…文学培养的共情能力尤其珍贵.',
+    ),
+    listen(
+      '男：这次比赛你只拿了第二名，会不会不甘心？\n女：说不遗憾是假的，但比起名次，我更在意自己有没有突破。备战过程中，我改掉了拖延的毛病，也学会了在压力下调整心态，这些收获比奖牌更有分量。',
+      'Cô gái coi trọng điều gì hơn thứ hạng?',
+      ['Số lượng huy chương giành được', 'Sự công nhận của khán giả', 'Sự đột phá và trưởng thành của bản thân trong quá trình chuẩn bị', 'Việc đánh bại mọi đối thủ'],
+      2,
+      '比起名次，我更在意自己有没有突破…这些收获比奖牌更有分量.',
+    ),
+  ],
+  reading: [
+    readSet(
+      'Thoát khỏi “kén thông tin”',
+      '法国社会心理学家勒庞在《乌合之众》中指出，个体一旦融入群体，就容易丧失独立思考的能力，变得盲从、冲动。这一论断虽然带有时代的局限，却至今仍能给我们启示。在社交媒体高度发达的今天，人们获取信息的渠道看似空前丰富，实际上却常常被算法推送的相似内容所包围。\n算法并非天然邪恶，它的初衷是提高信息分发的效率。问题在于，当平台以“用户停留时长”作为核心指标时，情绪强烈、立场鲜明的观点往往更容易获得传播，而理性、温和、需要耐心阅读的内容则被边缘化。久而久之，人们看到的不再是世界本来的样子，而是自己被不断放大的偏好。这种“信息茧房”会让人误以为多数人都和自己想法一致，从而对异见产生本能的排斥。\n要跳出这一困境，仅靠抱怨算法是不够的。个体需要主动接触不同立场的观点，在判断之前先弄清事实，并警惕那些刻意煽动情绪的表达。与此同时，平台也应当承担起相应的社会责任，把公共价值而非单纯的流量作为衡量标准。说到底，技术只是放大器，它放大的是人性中原本就存在的东西。一个社会能否保持理性，最终取决于每一个公民是否愿意为自己的判断负责。',
+      [
+        {
+          prompt: 'Theo đoạn 1, khi cá nhân hòa vào đám đông sẽ dễ gặp vấn đề gì?',
+          options: ['Mất khả năng tư duy độc lập, trở nên mù quáng và bốc đồng', 'Trở nên thông minh và lý trí hơn', 'Có được nhiều thông tin đa dạng hơn', 'Không còn nhu cầu giao tiếp xã hội'],
+          answer: 0,
+          explanation: '个体一旦融入群体，就容易丧失独立思考的能力，变得盲从、冲动.',
+        },
+        {
+          prompt: '“信息茧房” (kén thông tin) được giải thích như thế nào trong bài?',
+          options: ['Một loại phần mềm lưu trữ thông tin', 'Việc chỉ thấy thế giới theo sở thích được khuếch đại, tưởng mọi người cùng quan điểm nên bài xích ý kiến khác', 'Hệ thống bảo mật của mạng xã hội', 'Cách các cơ quan kiểm duyệt tin tức'],
+          answer: 1,
+          explanation: '人们看到的不再是世界本来的样子，而是自己被不断放大的偏好…误以为多数人都和自己想法一致，从而对异见产生本能的排斥.',
+        },
+        {
+          prompt: 'Theo tác giả, cần làm gì để vượt qua khó khăn này?',
+          options: ['Chỉ cần tắt mạng xã hội và không dùng điện thoại', 'Đổ lỗi hoàn toàn cho thuật toán và chờ nền tảng thay đổi', 'Cá nhân chủ động tiếp xúc quan điểm khác, kiểm chứng sự thật; nền tảng lấy giá trị công cộng làm chuẩn', 'Chỉ tin vào những gì có nhiều lượt thích'],
+          answer: 2,
+          explanation: '个体需要主动接触不同立场的观点…平台也应当承担起相应的社会责任，把公共价值而非单纯的流量作为衡量标准.',
+        },
+      ],
+    ),
+    readSet(
+      'Cạm bẫy của người sống sót',
+      '人们常常喜欢听成功者的故事：某人辍学创业，最终成为亿万富翁；某位作家被退稿数十次，依然坚持写作，终于一举成名。这些故事固然励志，却隐藏着一个不易察觉的逻辑陷阱——我们只看到了活下来的幸存者，却忽略了那些做出同样选择、却以失败告终的大多数。这就是所谓的“幸存者偏差”。\n幸存者偏差的危害，不仅在于它会让人们高估成功的概率，更在于它会误导人们对因果关系的判断。当一位成功者说“我成功是因为我从不妥协”时，这句话听起来很有道理；可是那些同样从不妥协却惨遭失败的人，已经没有机会站在台上分享经验了。于是，偶然被当成了必然，运气被包装成了能力，复杂的现实被简化成几句振奋人心的口号。\n指出这一点，并不是要否定努力的意义，而是提醒我们保持清醒：学习成功者的经验时，更要追问那些失败者为何失败；听取建议时，要留意提出建议的人是否只代表少数幸运儿。真正有智慧的借鉴，不是照搬别人的道路，而是理解其背后的条件与边界，再结合自身处境作出判断。毕竟，承认运气的存在，并不会让我们变得消极；相反，它让我们多一分谦逊，少一分盲从。',
+      [
+        {
+          prompt: '“幸存者偏差” trong bài có nghĩa là gì?',
+          options: ['Chỉ thấy số ít người sống sót/thành công mà bỏ qua đa số thất bại với cùng lựa chọn', 'Thiên vị dành cho những người yếu thế', 'Xu hướng quên đi những ký ức đau buồn', 'Niềm tin rằng may mắn quan trọng hơn nỗ lực'],
+          answer: 0,
+          explanation: '我们只看到了活下来的幸存者，却忽略了那些做出同样选择、却以失败告终的大多数.',
+        },
+        {
+          prompt: 'Tác giả nêu ví dụ “Tôi thành công vì tôi không bao giờ nhượng bộ” nhằm mục đích gì?',
+          options: ['Khuyên mọi người kiên trì đến cùng', 'Chứng minh nhượng bộ là thói quen xấu', 'Cho thấy người thất bại cùng lựa chọn không có cơ hội lên tiếng, khiến ngẫu nhiên bị coi là tất yếu, may mắn bị đóng gói thành năng lực', 'Phê bình những người thành công thiếu khiêm tốn'],
+          answer: 2,
+          explanation: '那些同样从不妥协却惨遭失败的人，已经没有机会站在台上分享经验了。于是，偶然被当成了必然，运气被包装成了能力.',
+        },
+        {
+          prompt: 'Quan điểm của tác giả về việc thừa nhận vai trò của may mắn là gì?',
+          options: ['Thừa nhận may mắn sẽ khiến con người trở nên tiêu cực', 'Không cần quan tâm đến may mắn, chỉ cần nỗ lực', 'May mắn là yếu tố duy nhất quyết định thành công', 'Thừa nhận may mắn không phủ định nỗ lực, mà giúp ta khiêm tốn hơn, biết xét điều kiện và giới hạn của kinh nghiệm thành công'],
+          answer: 3,
+          explanation: '承认运气的存在，并不会让我们变得消极；相反，它让我们多一分谦逊，少一分盲从…理解其背后的条件与边界.',
+        },
+      ],
+    ),
+  ],
+  writing: [
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['一个', '民族', '的', '文化', '自信', '，', '首先', '来自', '对', '自身', '文化', '的', '深刻', '理解', '和', '真诚', '热爱', '。'],
+      '一个民族的文化自信，首先来自对自身文化的深刻理解和真诚热爱。',
+    ),
+    order(
+      'Sắp xếp các từ thành câu hoàn chỉnh:',
+      ['与其', '在', '抱怨', '中', '消耗', '精力', '，', '不如', '把', '时间', '投入', '到', '切实', '的', '行动', '中', '去', '。'],
+      '与其在抱怨中消耗精力，不如把时间投入到切实的行动中去。',
+    ),
+    translation({
+      prompt: 'Dịch sang tiếng Trung: “Trong bối cảnh toàn cầu hóa ngày càng sâu rộng, việc bảo tồn bản sắc văn hóa dân tộc không có nghĩa là khép kín, mà là trên cơ sở giữ gìn cốt lõi truyền thống, chủ động tiếp thu những tinh hoa của văn minh nhân loại.”',
+      keywords: [
+        { label: 'toàn cầu hóa', any: ['全球化'] },
+        { label: 'ngày càng sâu rộng', any: ['日益深入', '不断深入', '越来越深入', '日益加深', '不断加深', '日趋深入'] },
+        { label: 'bảo tồn / bảo vệ', any: ['保护', '维护', '保留', '传承'] },
+        { label: 'bản sắc văn hóa dân tộc', any: ['民族文化特色', '文化特色', '民族特色', '文化身份', '文化特性', '民族文化'] },
+        { label: 'không có nghĩa là', any: ['并不意味着', '不意味着', '并不是', '不是', '并非'] },
+        { label: 'khép kín', any: ['闭关自守', '闭门造车', '自我封闭', '封闭', '排斥'] },
+        { label: 'mà là', any: ['而是', '而是要在', '而在于'] },
+        { label: 'giữ gìn cốt lõi truyền thống', any: ['坚守传统精髓', '保留传统精髓', '坚守传统', '保持传统', '守护传统', '传承传统', '坚守', '保持'] },
+        { label: 'trên cơ sở', any: ['基础上', '基础', '前提下'] },
+        { label: 'chủ động', any: ['主动', '积极'] },
+        { label: 'tiếp thu', any: ['吸收', '借鉴', '汲取', '学习'] },
+        { label: 'tinh hoa văn minh nhân loại', any: ['人类文明', '文明', '人类'] },
+        { label: 'thành tựu ưu tú', any: ['优秀成果', '优秀文化', '成果', '精华', '精粹', '长处'] },
+      ],
+      patterns: [
+        { label: 'Cụm từ 在…背景下', parts: [['在', '随着'], ['背景', '背景下', '进程', '时代']] },
+        { label: 'Cấu trúc 并不意味着…而是…', parts: [['意味着', '并不是', '不是', '并非'], ['而是', '而在于']] },
+        { label: 'Cụm từ 在…基础上', parts: [['在', '以'], ['基础', '前提下']] },
+      ],
+      minChars: 34,
+      idealChars: 52,
+      sampleAnswer: '在全球化日益深入的背景下，保护民族文化特色并不意味着闭关自守，而是在坚守传统精髓的基础上，主动吸收人类文明的优秀成果。',
+      explanation: 'Câu dài cần xác định rõ khung: 在…背景下 → 保护…并不意味着…，而是… → 在…基础上，主动吸收…。 Chú ý 日益深入 = ngày càng sâu rộng; 优秀成果 = thành tựu ưu tú.',
+    }),
+    essay({
+      prompt: 'Viết đoạn văn nghị luận khoảng 180 chữ Hán: “Công nghệ khiến con người xa cách nhau hơn hay gần nhau hơn?” Nêu quan điểm và ít nhất hai luận cứ.',
+      hint: 'Gợi ý: dùng 诚然…然而…, 把…当作… và 只有…才…; kết hợp lợi ích và mặt trái của công nghệ.',
+      keywords: [
+        { label: 'công nghệ', any: ['科技', '技术', '互联网', '社交媒体', '手机', '网络'] },
+        { label: 'gần nhau', any: ['拉近', '便捷', '联系', '沟通', '随时', '视频通话', '方便'] },
+        { label: 'xa cách', any: ['疏远', '距离', '冷漠', '面对面', '沉迷', '依赖', '隔阂', '无话可说', '流失', '低头', '虚拟'] },
+        { label: 'quan điểm', any: ['在我看来', '我认为', '诚然', '不可否认', '然而', '因此', '关键在于', '取决于'] },
+        { label: 'giải pháp', any: ['合理', '适度', '平衡', '珍惜', '放下', '现实', '真实', '主动', '面对面', '桥梁', '围墙', '关键'] },
+      ],
+      patterns: [
+        { label: 'Cấu trúc 诚然…然而…', parts: [['诚然', '不可否认', '虽然', '尽管'], ['然而', '但是', '但', '可是']] },
+        { label: 'Cấu trúc 把…当作…', parts: [['把', '将'], ['当作', '作为', '视为', '看成']] },
+        { label: 'Cấu trúc 只有…才…', parts: [['只有', '只要'], ['才', '就', '方能']] },
+      ],
+      connectors: ['诚然', '然而', '首先', '其次', '此外', '因此', '总之', '不可否认', '另一方面', '毕竟', '关键在于', '只有', '相反'],
+      minChars: 150,
+      idealChars: 195,
+      minSentences: 6,
+      sampleAnswer: '在我看来，科技究竟拉近还是疏远人与人之间的距离，取决于我们如何使用它。诚然，互联网和社交媒体让沟通变得前所未有的便捷。无论相隔多远，一条消息、一次视频通话就能让我们与家人朋友保持联系；素不相识的人也可以因为共同的兴趣走到一起。然而，当人们越来越习惯于隔着屏幕交流，面对面的温度却可能在不知不觉中流失。餐桌上各自低头看手机、朋友相聚却无话可说，这样的场景并不少见。过度依赖虚拟社交，还会让人满足于浅层的点赞和表情，逐渐失去倾听与共情的能力。因此，科技本身并没有善恶，关键在于使用它的人。我们应当把技术当作桥梁，而不是让它成为阻隔心灵的围墙。只有主动放下手机，珍惜现实中真实的相处，才能让科技真正服务于人的联结。',
+      explanation: 'Bài mẫu mở bài bằng quan điểm “tùy cách sử dụng”, dùng 诚然…然而… để soi hai mặt, 因此 để chuyển sang giải pháp với 把…当作… và kết bằng 只有…才… Cấu trúc lập luận rõ ràng, có tính phản biện.',
+    }),
+  ],
+};
